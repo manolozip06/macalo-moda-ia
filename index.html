@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>MACALO Moda con IA</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <h1>MACALO Moda con IA</h1>
+
+    <div class="contenedor">
+
+        <div class="opciones">
+
+            <h2>Personaliza tu prenda</h2>
+
+            <label>Tipo de prenda:</label>
+
+            <select
+                id="tipo"
+                onchange="cambiarPrenda()"
+            >
+
+                <option value="camiseta">
+                    Camiseta
+                </option>
+
+                <option value="pantalon">
+                    Pantalón
+                </option>
+
+            </select>
+
+            <br><br>
+
+            <label>Talla:</label>
+
+            <select id="talla">
+
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+
+            </select>
+
+            <br><br>
+
+            <label>Color:</label>
+
+            <input
+                type="color"
+                id="color"
+                onchange="cambiarColor()"
+            >
+
+            <br><br>
+
+            <button onclick="mostrarSeleccion()">
+
+                Ver selección
+
+            </button>
+
+            <p id="resultado"></p>
+
+        </div>
+
+        <div class="vista-producto">
+
+            <div class="prenda-container">
+
+                <div
+                    class="color-overlay"
+                    id="overlay">
+                </div>
+
+                <img
+                    src="camiseta.png"
+                    id="prendaImagen"
+                    class="prenda"
+                >
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
